@@ -1357,14 +1357,6 @@ paths:
                           isMinimumAmount: false
                           isPercentage: false
                         -
-                          rateNo: 388
-                          description: 'Distance Small Van'
-                          ratePerUnit: '0.51000'
-                          subTotal: '50.49'
-                          isActive: true
-                          isMinimumAmount: false
-                          isPercentage: false
-                        -
                           rateNo: 391
                           description: 'Additional insurance'
                           ratePerUnit: '3.00000'
@@ -1372,6 +1364,14 @@ paths:
                           isActive: true
                           isMinimumAmount: false
                           isPercentage: true
+                        -
+                          rateNo: 388
+                          description: 'Distance Small Van'
+                          ratePerUnit: '0.51000'
+                          subTotal: '50.49'
+                          isActive: true
+                          isMinimumAmount: false
+                          isPercentage: false
                         -
                           rateNo: 2
                           description: 'Extra stop'
@@ -1887,14 +1887,6 @@ paths:
                                 isMinimumAmount: false
                                 isPercentage: false
                               -
-                                rateNo: 388
-                                description: 'Distance Small Van'
-                                ratePerUnit: '0.51000'
-                                subTotal: '50.49'
-                                isActive: true
-                                isMinimumAmount: false
-                                isPercentage: false
-                              -
                                 rateNo: 391
                                 description: 'Additional insurance'
                                 ratePerUnit: '3.00000'
@@ -1902,6 +1894,14 @@ paths:
                                 isActive: true
                                 isMinimumAmount: false
                                 isPercentage: true
+                              -
+                                rateNo: 388
+                                description: 'Distance Small Van'
+                                ratePerUnit: '0.51000'
+                                subTotal: '50.49'
+                                isActive: true
+                                isMinimumAmount: false
+                                isPercentage: false
                               -
                                 rateNo: 2
                                 description: 'Extra stop'
@@ -2056,7 +2056,7 @@ paths:
                     type: order
                     id: 35558
                     createdAt: '2023-12-01T10:05:01+01:00'
-                    updatedAt: '2026-11-15T17:06:26+01:00'
+                    updatedAt: '2026-11-27T14:11:30+01:00'
                     attributes:
                       orderNo: 35558
                       date: '2023-12-01'
@@ -2168,15 +2168,15 @@ paths:
                               addedByCarrier: false
                               url: 'https://localhost//files/documenten/2023/12/28417_203d07d7-f3ed-4e56-93e6-00f45e2f94b2.pdf'
                             -
-                              documentId: 136
+                              documentId: 137
                               documentNo: 2
                               documentName: 'CMR 12345'
-                              timestamp: '2026-11-15T17:06:26+01:00'
+                              timestamp: '2026-11-27T14:11:30+01:00'
                               fileType: pdf
                               category: delivery_note
                               internal: false
                               addedByCarrier: false
-                              url: 'https://localhost//files/documenten/2023/12/28417_4c5c2df2-4774-4f64-b419-1351aea9e6b7.pdf'
+                              url: 'https://localhost//files/documenten/2023/12/28417_d4e45110-de66-464f-bc27-d4448032335e.pdf'
                       goods:
                         -
                           packageId: 21370
@@ -2240,7 +2240,7 @@ paths:
                         example: '2023-12-01T10:05:01+01:00'
                       updatedAt:
                         type: string
-                        example: '2026-11-15T17:06:26+01:00'
+                        example: '2026-11-27T14:11:30+01:00'
                       attributes:
                         type: object
                         properties:
@@ -2428,15 +2428,15 @@ paths:
                                     addedByCarrier: false
                                     url: 'https://localhost//files/documenten/2023/12/28417_203d07d7-f3ed-4e56-93e6-00f45e2f94b2.pdf'
                                   -
-                                    documentId: 136
+                                    documentId: 137
                                     documentNo: 2
                                     documentName: 'CMR 12345'
-                                    timestamp: '2026-11-15T17:06:26+01:00'
+                                    timestamp: '2026-11-27T14:11:30+01:00'
                                     fileType: pdf
                                     category: delivery_note
                                     internal: false
                                     addedByCarrier: false
-                                    url: 'https://localhost//files/documenten/2023/12/28417_4c5c2df2-4774-4f64-b419-1351aea9e6b7.pdf'
+                                    url: 'https://localhost//files/documenten/2023/12/28417_d4e45110-de66-464f-bc27-d4448032335e.pdf'
                             items:
                               type: object
                               properties:
@@ -3010,7 +3010,7 @@ paths:
                     type: order
                     id: 41694
                     createdAt: '2026-06-03T21:22:12+02:00'
-                    updatedAt: '2026-11-15T17:06:25+01:00'
+                    updatedAt: '2026-11-27T14:11:29+01:00'
                     attributes:
                       orderNo: 41694
                       date: '2026-07-14'
@@ -3136,7 +3136,7 @@ paths:
                         example: '2026-06-03T21:22:12+02:00'
                       updatedAt:
                         type: string
-                        example: '2026-11-15T17:06:25+01:00'
+                        example: '2026-11-27T14:11:29+01:00'
                       attributes:
                         type: object
                         properties:
@@ -6603,7 +6603,7 @@ paths:
                     type: customer
                     id: 2001
                     createdAt: '2023-12-01T10:05:01+01:00'
-                    updatedAt: '2026-11-15T17:06:27+01:00'
+                    updatedAt: '2026-11-27T14:11:30+01:00'
                     attributes:
                       customerNo: 2001
                       companyName: 'EasyTrans Software B.V.'
@@ -6685,7 +6685,7 @@ paths:
                         example: '2023-12-01T10:05:01+01:00'
                       updatedAt:
                         type: string
-                        example: '2026-11-15T17:06:27+01:00'
+                        example: '2026-11-27T14:11:30+01:00'
                       attributes:
                         type: object
                         properties:
